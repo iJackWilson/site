@@ -9,7 +9,6 @@ export default function Home() {
   const [showFixedNav, setShowFixedNav] = useState(false)
   const mainRef = useRef<HTMLDivElement>(null)
   const aboutRef = useRef<HTMLDivElement>(null)
-  const projectsRef = useRef<HTMLDivElement>(null)
   const talksRef = useRef<HTMLDivElement>(null)
   const contactRef = useRef<HTMLDivElement>(null)
 
@@ -20,8 +19,6 @@ export default function Home() {
       const href = target.getAttribute("href")
       if (href === "#about") {
         aboutRef.current?.scrollIntoView({ behavior: "smooth" })
-      } else if (href === "#projects") {
-        projectsRef.current?.scrollIntoView({ behavior: "smooth" })
       } else if (href === "#talks") {
         talksRef.current?.scrollIntoView({ behavior: "smooth" })
       } else if (href === "#contact") {
@@ -66,17 +63,14 @@ export default function Home() {
         <div className="relative z-10 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-4">Jack Wilson</h1>
           <h2 className="text-xl md:text-2xl text-gray-300 mb-8">
-            Senior Application Security Engineer @{" "}
-            <Link href="https://vercel.com" className="text-white hover:text-gray-300 transition-colors">
-              Vercel
+            Staff Security Engineer @{" "}
+            <Link href="https://sanity.io" className="text-white hover:text-gray-300 transition-colors">
+              Sanity
             </Link>
           </h2>
           <nav className="flex justify-center space-x-6">
             <a href="#about" className="text-white hover:text-gray-300 hover:underline transition-colors">
               About
-            </a>
-            <a href="#projects" className="text-white hover:text-gray-300 hover:underline transition-colors">
-              Projects
             </a>
             <a href="#talks" className="text-white hover:text-gray-300 hover:underline transition-colors">
               Talks
@@ -112,34 +106,6 @@ export default function Home() {
             <li>- DC4420 (London DEFCON Group)</li>
             <li>- Cyber Re:coded</li>
           </ul>
-        </div>
-      </section>
-
-      <section ref={projectsRef} className="min-h-screen bg-black text-white p-8 pt-20 snap-start">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold mb-6">Projects</h2>
-          <table className="w-full mb-6">
-            <thead>
-              <tr className="border-b border-gray-700">
-                <th className="text-left py-2">Project</th>
-                <th className="text-left py-2">Description</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-gray-700">
-                <td className="py-2">TODO</td>
-                <td className="py-2">TODO</td>
-              </tr>
-              <tr className="border-b border-gray-700">
-                <td className="py-2">TODO</td>
-                <td className="py-2">TODO</td>
-              </tr>
-              <tr>
-                <td className="py-2">TODO</td>
-                <td className="py-2">TODO</td>
-              </tr>
-            </tbody>
-          </table>
         </div>
       </section>
 
