@@ -7,8 +7,8 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Jack Wilson - Senior Application Security Engineer",
-  description: "Personal website of Jack Wilson, Senior Application Security Engineer",
+  title: "Jack Wilson - Staff Security Engineer",
+  description: "Personal website of Jack Wilson, Staff Security Engineer",
 }
 
 export default function RootLayout({
